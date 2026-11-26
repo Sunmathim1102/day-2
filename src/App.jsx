@@ -1,27 +1,23 @@
-import { useState } from "react";
-import HelloWorld from "./hello-world";
-import HelloChennai from "./hello-chennai";
-import MiComponent from "./mi/mi-component";
 import BoxComponent from "./boxes/boxes";
-import SymbolOfExcellence from "./symbol-of-excellence/symbol-of-excellence";
-import HelloComponent from "./props/hello-component";
-import { BoxComponentData, symbolOfExcellence } from "./data";
+import { BoxComponentData } from "./data";
+
+import HeroSection from "./hero-section/hero-section";
+import { heroData } from "./hero-section/hero-data";
+
+import LearnersSection from "./learners-section/learners-section";
+import { learnersData } from "./learners-section/learners-data";
 
 function App() {
-  const [count, setCount] = useState(0);
-
   return (
     <div>
-      {/* <HelloWorld />
-      <HelloWorld />
-      <HelloChennai />
-      <MiComponent /> */}
+      {/* Existing Box Component */}
       <BoxComponent data={BoxComponentData} />
-      <SymbolOfExcellence data={symbolOfExcellence} />
-      <SymbolOfExcellence />
-      {/* <HelloComponent data={1} color="Red" />
-      <HelloComponent data={100} />
-      <HelloComponent data="Sreesairam" color="White" /> */}
+
+      {/* Hero Section */}
+      <HeroSection data={heroData} />
+
+      {/* Learners Section */}
+      <LearnersSection data={learnersData} />
     </div>
   );
 }
